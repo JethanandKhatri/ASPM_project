@@ -3,5 +3,4 @@ dist/
 .claude/
 .agents/
 .git-template/
-.env
-.env.local
+config.bat
